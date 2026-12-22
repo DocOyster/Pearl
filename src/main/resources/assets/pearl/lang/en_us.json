@@ -4,6 +4,7 @@
   "item.pearl.akoya_oyster": "Akoya Oyster",
   "item.pearl.akoya_pearl": "Akoya Pearl",
   "item.pearl.pearl_fragment": "Pearl Fragment",
-  "tooltip.pearl.shuck": "Craft with a pickaxe, axe, shovel, hoe or sword.",
-  "tooltip.pearl.crush": "Craft with a pickaxe for 1–4 fragments."
+  "tooltip.pearl.shuck": "Eat whole or shuck with a tool or sword for a 30% pearl chance.",
+  "tooltip.pearl.crush": "Craft with a pickaxe for 1–4 fragments.",
+  "item.pearl.akoya_shell": "Empty Akoya Shell"
 }

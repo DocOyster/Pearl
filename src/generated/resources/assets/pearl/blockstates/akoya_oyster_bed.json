@@ -1,7 +1,36 @@
 {
   "variants": {
-    "": {
+    "rotation=0": {
       "model": "pearl:block/akoya_oyster_bed"
-    }
+    },
+    "rotation=1": {
+      "model": "pearl:block/akoya_oyster_bed",
+      "y": 90
+    },
+    "rotation=2": {
+      "model": "pearl:block/akoya_oyster_bed",
+      "y": 180
+    },
+    "rotation=3": {
+      "model": "pearl:block/akoya_oyster_bed",
+      "y": 270
+    },
+    "rotation=4": [
+      {
+        "model": "pearl:block/akoya_oyster_bed"
+      },
+      {
+        "model": "pearl:block/akoya_oyster_bed",
+        "y": 90
+      },
+      {
+        "model": "pearl:block/akoya_oyster_bed",
+        "y": 180
+      },
+      {
+        "model": "pearl:block/akoya_oyster_bed",
+        "y": 270
+      }
+    ]
   }
 }

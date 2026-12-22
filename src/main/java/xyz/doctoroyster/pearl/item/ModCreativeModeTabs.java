@@ -19,6 +19,7 @@ public final class ModCreativeModeTabs {
                 .displayItems((parameters, output) -> {
                     output.accept(ModBlocks.AKOYA_OYSTER_BED.get());
                     output.accept(ModItems.AKOYA_OYSTER.get());
+                    output.accept(ModItems.AKOYA_SHELL.get());
                     output.accept(ModItems.AKOYA_PEARL.get());
                     output.accept(ModItems.PEARL_FRAGMENT.get());
                 }).build());
