@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "pearl:block/akoya_oyster_bed_bottom",
+    "side": "pearl:block/akoya_oyster_bed_side",
+    "top": "pearl:block/akoya_oyster_bed_top"
+  }
+}

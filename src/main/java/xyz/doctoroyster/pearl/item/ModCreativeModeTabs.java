@@ -1,0 +1,27 @@
+package xyz.doctoroyster.pearl.item;
+
+import net.minecraft.core.registries.Registries;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.item.CreativeModeTab;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.neoforge.registries.DeferredRegister;
+import xyz.doctoroyster.pearl.Pearl;
+import xyz.doctoroyster.pearl.block.ModBlocks;
+
+public final class ModCreativeModeTabs {
+    private static final DeferredRegister<CreativeModeTab> TABS =
+            DeferredRegister.create(Registries.CREATIVE_MODE_TAB, Pearl.MODID);
+
+    public static void register(IEventBus eventBus) {
+        TABS.register("pearl", () -> CreativeModeTab.builder()
+                .title(Component.translatable("itemGroup.pearl"))
+                .icon(ModItems.AKOYA_PEARL::toStack)
+                .displayItems((parameters, output) -> {
+                    output.accept(ModBlocks.AKOYA_OYSTER_BED.get());
+                    output.accept(ModItems.AKOYA_OYSTER.get());
+                    output.accept(ModItems.AKOYA_PEARL.get());
+                    output.accept(ModItems.PEARL_FRAGMENT.get());
+                }).build());
+        TABS.register(eventBus);
+    }
+}

@@ -1,0 +1,9 @@
+{
+  "itemGroup.pearl": "Pearl",
+  "block.pearl.akoya_oyster_bed": "Akoya Oyster Bed",
+  "item.pearl.akoya_oyster": "Akoya Oyster",
+  "item.pearl.akoya_pearl": "Akoya Pearl",
+  "item.pearl.pearl_fragment": "Pearl Fragment",
+  "tooltip.pearl.shuck": "Craft with a pickaxe, axe, shovel, hoe or sword.",
+  "tooltip.pearl.crush": "Craft with a pickaxe for 1–4 fragments."
+}
