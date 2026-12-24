@@ -4,8 +4,9 @@ import java.util.List;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.food.FoodProperties;
-import net.minecraft.world.item.Item;
 import net.minecraft.world.item.component.ItemLore;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -18,11 +19,28 @@ public final class ModItems {
             .nutrition(5).saturationModifier(0.4F).build();
 
     public static final DeferredItem<Item> AKOYA_OYSTER = ITEMS.registerSimpleItem("akoya_oyster",
-            props -> props.food(OYSTER_FOOD).component(DataComponents.LORE, hint("tooltip.pearl.shuck")));
-    public static final DeferredItem<Item> AKOYA_SHELL = ITEMS.registerSimpleItem("akoya_shell");
-    public static final DeferredItem<Item> AKOYA_PEARL = ITEMS.registerSimpleItem("akoya_pearl",
-            props -> props.component(DataComponents.LORE, hint("tooltip.pearl.crush")));
-    public static final DeferredItem<Item> PEARL_FRAGMENT = ITEMS.registerSimpleItem("pearl_fragment");
+            props -> props.food(OYSTER_FOOD));
+    public static final DeferredItem<? extends Item> AKOYA_SHELL = ITEMS.registerItem("akoya_shell", GrindableItem::new);
+    public static final DeferredItem<Item> AKOYA_PEARL = ITEMS.registerSimpleItem("akoya_pearl");
+    public static final DeferredItem<? extends Item> PEARL_FRAGMENT = ITEMS.registerItem("pearl_fragment", GrindableItem::new);
+    public static final DeferredItem<Item> PERFECT_AKOYA_PEARL = ITEMS.registerSimpleItem("perfect_akoya_pearl");
+    public static final DeferredItem<Item> PEARLESCENCE = ITEMS.registerSimpleItem("pearlescence");
+    public static final DeferredItem<Item> AKOYA_PEARL_BRACELET = ITEMS.registerSimpleItem("akoya_pearl_bracelet",
+            props -> props.stacksTo(1).component(DataComponents.LORE, hint("tooltip.pearl.breathe")));
+
+    public static final DeferredItem<CopperSieveItem> COPPER_SIEVE = ITEMS.registerItem("copper_sieve",
+            CopperSieveItem::new, props -> props.component(DataComponents.LORE, hint("tooltip.pearl.sieve")));
+
+    private static final class GrindableItem extends Item {
+        private GrindableItem(Properties props) {
+            super(props);
+        }
+
+        @Override
+        public boolean canGrindstoneRepair(ItemStack stack) {
+            return true;
+        }
+    }
 
     private static ItemLore hint(String key) {
         return new ItemLore(List.of(Component.translatable(key)));

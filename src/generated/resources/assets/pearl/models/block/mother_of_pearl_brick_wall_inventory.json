@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "pearl:block/mother_of_pearl_bricks"
+  }
+}

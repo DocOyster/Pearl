@@ -5,8 +5,8 @@ import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
-import xyz.doctoroyster.pearl.Pearl;
 import xyz.doctoroyster.pearl.block.ModBlocks;
+import xyz.doctoroyster.pearl.Pearl;
 
 public class ModBlockTagProvider extends BlockTagsProvider {
     public ModBlockTagProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookup) {
@@ -16,5 +16,12 @@ public class ModBlockTagProvider extends BlockTagsProvider {
     @Override
     protected void addTags(HolderLookup.Provider provider) {
         tag(BlockTags.MINEABLE_WITH_PICKAXE).add(ModBlocks.AKOYA_OYSTER_BED.get());
+        for (var family : ModBlocks.NACRE) {
+            tag(BlockTags.MINEABLE_WITH_PICKAXE).add(family.base().get(), family.stairs().get(),
+                    family.slab().get(), family.wall().get());
+            tag(BlockTags.STAIRS).add(family.stairs().get());
+            tag(BlockTags.SLABS).add(family.slab().get());
+            tag(BlockTags.WALLS).add(family.wall().get());
+        }
     }
 }

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "pearl:mother_of_pearl_block",
+  "result": {
+    "count": 1,
+    "id": "pearl:mother_of_pearl_tile_stairs"
+  }
+}

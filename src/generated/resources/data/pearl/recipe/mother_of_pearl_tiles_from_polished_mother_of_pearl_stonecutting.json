@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "pearl:polished_mother_of_pearl",
+  "result": {
+    "count": 1,
+    "id": "pearl:mother_of_pearl_tiles"
+  }
+}

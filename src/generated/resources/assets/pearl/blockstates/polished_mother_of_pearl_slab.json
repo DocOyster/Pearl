@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "pearl:block/polished_mother_of_pearl_slab"
+    },
+    "type=double": {
+      "model": "pearl:block/polished_mother_of_pearl"
+    },
+    "type=top": {
+      "model": "pearl:block/polished_mother_of_pearl_slab_top"
+    }
+  }
+}

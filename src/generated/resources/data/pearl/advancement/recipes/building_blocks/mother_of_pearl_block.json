@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_pearlescence": {
+      "conditions": {
+        "items": [
+          {
+            "items": "pearl:pearlescence"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "pearl:mother_of_pearl_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_pearlescence"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "pearl:mother_of_pearl_block"
+    ]
+  }
+}

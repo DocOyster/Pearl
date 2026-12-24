@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "pearl:block/polished_mother_of_pearl"
+  }
+}

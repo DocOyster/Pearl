@@ -17,6 +17,7 @@ public final class DataGenerators {
         var output = generator.getPackOutput();
         var lookup = event.getLookupProvider();
         generator.addProvider(true, new ModModelProvider(output));
+        generator.addProvider(true, new ModSoundProvider(output));
         generator.addProvider(true, new ModRecipeProvider.Runner(output, lookup));
         generator.addProvider(true, new ModBlockTagProvider(output, lookup));
         generator.addProvider(true, new LootTableProvider(output, Set.of(), List.of(

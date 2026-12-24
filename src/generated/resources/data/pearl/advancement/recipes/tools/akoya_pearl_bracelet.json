@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_perfect_akoya_pearl": {
+      "conditions": {
+        "items": [
+          {
+            "items": "pearl:perfect_akoya_pearl"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "pearl:akoya_pearl_bracelet"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_perfect_akoya_pearl"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "pearl:akoya_pearl_bracelet"
+    ]
+  }
+}

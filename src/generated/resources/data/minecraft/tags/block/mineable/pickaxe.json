@@ -1,5 +1,21 @@
 {
   "values": [
-    "pearl:akoya_oyster_bed"
+    "pearl:akoya_oyster_bed",
+    "pearl:mother_of_pearl_block",
+    "pearl:mother_of_pearl_stairs",
+    "pearl:mother_of_pearl_slab",
+    "pearl:mother_of_pearl_wall",
+    "pearl:polished_mother_of_pearl",
+    "pearl:polished_mother_of_pearl_stairs",
+    "pearl:polished_mother_of_pearl_slab",
+    "pearl:polished_mother_of_pearl_wall",
+    "pearl:mother_of_pearl_bricks",
+    "pearl:mother_of_pearl_brick_stairs",
+    "pearl:mother_of_pearl_brick_slab",
+    "pearl:mother_of_pearl_brick_wall",
+    "pearl:mother_of_pearl_tiles",
+    "pearl:mother_of_pearl_tile_stairs",
+    "pearl:mother_of_pearl_tile_slab",
+    "pearl:mother_of_pearl_tile_wall"
   ]
 }

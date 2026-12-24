@@ -1,0 +1,18 @@
+{
+  "item.copper_sieve.open": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "block.copper.hit"
+      }
+    ]
+  },
+  "item.copper_sieve.shake": {
+    "sounds": [
+      {
+        "type": "event",
+        "name": "item.armor.equip_copper"
+      }
+    ]
+  }
+}

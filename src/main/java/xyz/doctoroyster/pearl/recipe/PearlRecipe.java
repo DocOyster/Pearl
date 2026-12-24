@@ -10,17 +10,17 @@ import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.tags.ItemTags;
-import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.CraftingBookCategory;
 import net.minecraft.world.item.crafting.CraftingInput;
 import net.minecraft.world.item.crafting.CustomRecipe;
 import net.minecraft.world.item.crafting.RecipeSerializer;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.common.CommonHooks;
 import net.neoforged.neoforge.registries.DeferredRegister;
-import xyz.doctoroyster.pearl.Pearl;
 import xyz.doctoroyster.pearl.item.ModItems;
+import xyz.doctoroyster.pearl.Pearl;
 
 public final class PearlRecipe extends CustomRecipe {
     private static final int PEARL_CHANCE_PERCENT = 30;

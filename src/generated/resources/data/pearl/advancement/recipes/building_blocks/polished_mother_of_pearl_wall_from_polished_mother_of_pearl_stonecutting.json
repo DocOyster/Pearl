@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_polished_mother_of_pearl": {
+      "conditions": {
+        "items": [
+          {
+            "items": "pearl:polished_mother_of_pearl"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "pearl:polished_mother_of_pearl_wall_from_polished_mother_of_pearl_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_polished_mother_of_pearl"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "pearl:polished_mother_of_pearl_wall_from_polished_mother_of_pearl_stonecutting"
+    ]
+  }
+}

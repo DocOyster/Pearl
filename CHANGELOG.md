@@ -1,5 +1,27 @@
 # Changelog
 
+## Pearl v0.0.3-alpha
+
+Minecraft 1.21.11 · NeoForge · Pre-release
+
+### Trading
+- Spend Akoya Pearls in villager trades. Each pearl replaces one emerald. You can mix pearls and emeralds when the second payment slot is free.
+- Perfect Akoya Pearls are kept out of emerald payments.
+
+### Copper Sieve and Akoya Pearl Bracelet
+- Craft a Copper Sieve from three copper ingots. Load up to 37 Akoya Pearls by hand or shift-click a stack to fill empty holes.
+- Press Shake to sort the pearls. Perfect Akoya Pearls stay in place. The rest drop at your feet as Pearl Fragments.
+- A new sieve lasts eight shakes in Survival.
+- Craft eight Perfect Akoya Pearls into a bracelet. Hold it in your offhand to breathe underwater.
+
+### Building with Nacre
+- Grind Empty Akoya Shells and Pearl Fragments into Pearlescence. The Grindstone accepts either material or both together.
+- Build with Nacre Blocks, Polished Nacre, Nacre Bricks and Nacre Tiles. All four have matching stairs, slabs and walls, with Stonecutter support.
+
+### Known limitations
+- Akoya Oyster Beds are still available only in Creative mode.
+- Villager prices and automatic payments still use emeralds. Place pearls in the payment slots manually.
+
 ## Pearl v0.0.2-alpha
 
 Minecraft 1.21.11 · NeoForge · Pre-release

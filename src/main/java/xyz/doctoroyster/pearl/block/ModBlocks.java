@@ -1,15 +1,20 @@
 package xyz.doctoroyster.pearl.block;
 
+import java.util.List;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.SlabBlock;
 import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.StairBlock;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.WallBlock;
 import net.minecraft.world.level.material.MapColor;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.common.util.DeferredSoundType;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
-import xyz.doctoroyster.pearl.Pearl;
 import xyz.doctoroyster.pearl.item.ModItems;
+import xyz.doctoroyster.pearl.Pearl;
 
 public final class ModBlocks {
     public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(Pearl.MODID);
@@ -21,8 +26,30 @@ public final class ModBlocks {
             properties -> new AkoyaOysterBedBlock(properties.mapColor(MapColor.SAND).sound(OYSTER_BED_SOUND)
                     .strength(1.5F).requiresCorrectToolForDrops()));
 
+    public record Family(DeferredBlock<Block> base, DeferredBlock<StairBlock> stairs,
+                         DeferredBlock<SlabBlock> slab, DeferredBlock<WallBlock> wall) {}
+
+    // Progression order is also the order in the creative tab and stonecutter.
+    public static final List<Family> NACRE = List.of(
+            family("mother_of_pearl_block", "mother_of_pearl"),
+            family("polished_mother_of_pearl", "polished_mother_of_pearl"),
+            family("mother_of_pearl_bricks", "mother_of_pearl_brick"),
+            family("mother_of_pearl_tiles", "mother_of_pearl_tile"));
+
+    private static Family family(String name, String stem) {
+        var base = BLOCKS.registerBlock(name, props -> new Block(nacre(props)));
+        return new Family(base,
+                BLOCKS.registerBlock(stem + "_stairs", props -> new StairBlock(base.get().defaultBlockState(), nacre(props))),
+                BLOCKS.registerBlock(stem + "_slab", props -> new SlabBlock(nacre(props))),
+                BLOCKS.registerBlock(stem + "_wall", props -> new WallBlock(nacre(props))));
+    }
+
+    private static BlockBehaviour.Properties nacre(BlockBehaviour.Properties props) {
+        return props.mapColor(MapColor.QUARTZ).sound(SoundType.CALCITE).strength(0.8F).requiresCorrectToolForDrops();
+    }
+
     public static void register(IEventBus eventBus) {
-        ModItems.ITEMS.registerSimpleBlockItem(AKOYA_OYSTER_BED);
+        BLOCKS.getEntries().forEach(ModItems.ITEMS::registerSimpleBlockItem);
         BLOCKS.register(eventBus);
     }
 }

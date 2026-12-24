@@ -17,6 +17,12 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
     @Override
     protected void generate() {
         dropOther(ModBlocks.AKOYA_OYSTER_BED.get(), ModItems.AKOYA_OYSTER.get());
+        for (var family : ModBlocks.NACRE) {
+            dropSelf(family.base().get());
+            dropSelf(family.stairs().get());
+            dropSelf(family.wall().get());
+            add(family.slab().get(), this::createSlabItemTable);
+        }
     }
 
     @Override

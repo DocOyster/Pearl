@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "pearl:block/polished_mother_of_pearl"
+  }
+}
