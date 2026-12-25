@@ -1,3 +1,15 @@
+Third-party notice for CurseForge Academy
+
+The MIT license below applies only to material from Kaupenjoe's
+CurseForge Academy project. It grants no rights to Pearl's original
+code, artwork, textures or documentation. See LICENSE for Pearl's terms.
+
+Tutorial source
+https://github.com/CurseForgeAcademy/Minecraft-Academy-Mod/tree/1bbcf8c976d05e1cc7e03b4579fa3285ea75e97d
+
+Upstream license
+https://github.com/CurseForgeAcademy/Minecraft-Academy-Mod/blob/43335099c31d11034c77ce0d9480fea821a962d8/LICENSE
+
 MIT License
 
 Copyright (c) 2026 Kaupenjoe

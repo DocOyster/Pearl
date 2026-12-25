@@ -1,9 +1,11 @@
 license="${mod_license}"
+issueTrackerURL="https://github.com/DocOyster/Pearl/issues"
 
 [[mods]]
 modId="${mod_id}"
 version="${mod_version}"
 displayName="${mod_name}"
+displayURL="https://github.com/DocOyster/Pearl"
 authors="DoctorOyster"
 description='''
 Shuck Akoya oysters and trade their pearls, or sift for Perfect Pearls to craft a bracelet that lets you breathe underwater. Grind shells and fragments into Pearlescence to build with Nacre.

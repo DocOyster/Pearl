@@ -1,5 +1,18 @@
 # Changelog
 
+## Pearl v0.0.4-alpha
+
+Minecraft 1.21.11 · NeoForge · Pre-release
+
+### Diving for Akoya Oysters
+- Akoya Oyster Beds now grow in wild colonies. Look for sand and gravel along ocean shores, especially in lukewarm water.
+- Bring a pickaxe and follow the bubbles. Most colonies are in shallow water, but a deeper dive can uncover a larger patch.
+- Each oyster releases bubbles in short, irregular bursts. You can still catch your breath above a bed between bursts.
+
+### Known limitations
+- In existing worlds, wild colonies appear only in newly generated chunks.
+- Harvested beds don’t regrow yet.
+
 ## Pearl v0.0.3-alpha
 
 Minecraft 1.21.11 · NeoForge · Pre-release

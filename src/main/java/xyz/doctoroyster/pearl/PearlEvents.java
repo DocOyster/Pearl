@@ -1,12 +1,18 @@
 package xyz.doctoroyster.pearl;
 
+import net.minecraft.core.BlockPos;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.block.Blocks;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.common.NeoForgeMod;
-import net.neoforged.neoforge.event.entity.living.LivingBreatheEvent;
 import net.neoforged.neoforge.event.GrindstoneEvent;
+import net.neoforged.neoforge.event.entity.living.LivingBreatheEvent;
+import net.neoforged.neoforge.event.tick.PlayerTickEvent;
+import xyz.doctoroyster.pearl.block.AkoyaOysterBedBlock;
+import xyz.doctoroyster.pearl.block.ModBlocks;
 import xyz.doctoroyster.pearl.item.ModItems;
 
 @EventBusSubscriber(modid = Pearl.MODID)
@@ -18,6 +24,23 @@ public final class PearlEvents {
                 && player.getEyeInFluidType() == NeoForgeMod.WATER_TYPE.value()) {
             event.setCanBreathe(true);
             event.setRefillAirAmount(0);
+        }
+    }
+
+    // Work scales with swimmers, even when thousands of beds are loaded.
+    @SubscribeEvent
+    public static void oysterAir(PlayerTickEvent.Post event) {
+        if (!(event.getEntity() instanceof ServerPlayer player) || player.isSpectator()
+                || player.tickCount % AkoyaOysterBedBlock.BUBBLE_INTERVAL != 0
+                || player.getAirSupply() >= player.getMaxAirSupply()) return;
+        var eyes = BlockPos.containing(player.getEyePosition());
+        var state = player.level().getBlockState(eyes);
+        for (int i = 1; i <= AkoyaOysterBedBlock.BUBBLE_HEIGHT && state.is(Blocks.WATER); i++) {
+            state = player.level().getBlockState(eyes.below(i));
+            if (state.is(ModBlocks.AKOYA_OYSTER_BED.get())) {
+                player.setAirSupply(Math.min(player.getMaxAirSupply(), player.getAirSupply() + 25));
+                return;
+            }
         }
     }
 

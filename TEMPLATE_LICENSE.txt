@@ -1,3 +1,9 @@
+Third-party notice for the NeoForged project template
+
+The MIT license below applies only to material supplied with the
+NeoForged project template. It grants no rights to Pearl's original
+code, artwork, textures or documentation. See LICENSE for Pearl's terms.
+
 MIT License
 
 Copyright (c) 2023 NeoForged project

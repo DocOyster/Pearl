@@ -1,0 +1,28 @@
+name: Bug report
+description: Report a problem with Pearl
+body:
+  - type: textarea
+    id: setup
+    attributes:
+      label: Game setup
+      description: Include your Minecraft, NeoForge and Pearl versions, whether you played alone or on a server, and any other mods installed.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I reproduce it?
+      description: Walk me through what you did. For wild oyster beds, a test world seed and coordinates can help.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or log excerpts
+      description: Remove personal details before sharing anything here. Reports are public.

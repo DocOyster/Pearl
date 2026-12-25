@@ -1,0 +1,14 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:beach",
+    "minecraft:deep_lukewarm_ocean",
+    "minecraft:deep_ocean",
+    "minecraft:lukewarm_ocean",
+    "minecraft:ocean",
+    "minecraft:stony_shore",
+    "minecraft:warm_ocean"
+  ],
+  "features": "pearl:akoya_oyster_patch",
+  "step": "top_layer_modification"
+}

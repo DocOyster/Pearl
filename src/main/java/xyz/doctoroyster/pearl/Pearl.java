@@ -7,6 +7,7 @@ import xyz.doctoroyster.pearl.item.ModCreativeModeTabs;
 import xyz.doctoroyster.pearl.item.ModItems;
 import xyz.doctoroyster.pearl.menu.SieveMenu;
 import xyz.doctoroyster.pearl.recipe.PearlRecipe;
+import xyz.doctoroyster.pearl.worldgen.ModWorldgen;
 
 @Mod(Pearl.MODID)
 public class Pearl {
@@ -15,6 +16,7 @@ public class Pearl {
     public Pearl(IEventBus modEventBus) {
         ModSounds.register(modEventBus);
         ModBlocks.register(modEventBus);
+        ModWorldgen.FEATURES.register(modEventBus);
         ModItems.register(modEventBus);
         ModCreativeModeTabs.register(modEventBus);
         PearlRecipe.register(modEventBus);

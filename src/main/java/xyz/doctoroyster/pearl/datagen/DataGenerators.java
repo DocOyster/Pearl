@@ -7,7 +7,9 @@ import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.data.event.GatherDataEvent;
+import net.neoforged.neoforge.common.data.DatapackBuiltinEntriesProvider;
 import xyz.doctoroyster.pearl.Pearl;
+import xyz.doctoroyster.pearl.worldgen.ModWorldgen;
 
 @EventBusSubscriber(modid = Pearl.MODID)
 public final class DataGenerators {
@@ -16,6 +18,8 @@ public final class DataGenerators {
         var generator = event.getGenerator();
         var output = generator.getPackOutput();
         var lookup = event.getLookupProvider();
+        generator.addProvider(true, new DatapackBuiltinEntriesProvider(output, lookup,
+                ModWorldgen.registries(), Set.of(Pearl.MODID)));
         generator.addProvider(true, new ModModelProvider(output));
         generator.addProvider(true, new ModSoundProvider(output));
         generator.addProvider(true, new ModRecipeProvider.Runner(output, lookup));

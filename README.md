@@ -8,7 +8,7 @@ An Akoya Oyster can be a quick meal or the start of a treasure hunt. Shuck it wi
 
 Download the mod JAR from [GitHub Releases](https://github.com/DocOyster/Pearl/releases) and put it in the `mods` folder of your NeoForge instance.
 
-Akoya Oyster Beds are available in the Pearl Creative tab. They don’t generate naturally yet. Place a few underwater, then switch to Survival and bring a pickaxe. Watch what happens to your air supply when you swim through the bubbles.
+Look for little bursts of bubbles over sand and gravel along ocean shores, especially in lukewarm water. Bring a pickaxe and try hovering over a bed before you harvest it. In existing worlds, explore newly generated areas to find wild oysters. Beds are also available in the Pearl Creative tab.
 
 ## Things to try
 
@@ -19,7 +19,6 @@ Akoya Oyster Beds are available in the Pearl Creative tab. They don’t generate
 
 ## Planned features
 
-- Naturally occurring oyster beds in habitats inspired by their real-world counterparts.
 - Black-lip, Gold-lip/White-lip and Rainbow oysters, each with distinctive pearls.
 - Oyster farming and a way to harvest oyster meat when shucking.
 
@@ -27,4 +26,8 @@ Akoya Oyster Beds are available in the Pearl Creative tab. They don’t generate
 
 I’m DoctorOyster, and Pearl is my first Minecraft mod. I’m learning with [Kaupenjoe’s tutorial series at CurseForge Academy](https://www.youtube.com/playlist?list=PLDLaxSiEu27tSmd-mRpbyFqmH2e5DQkbW).
 
-© DoctorOyster. [All Rights Reserved](LICENSE). See also the [Academy license](ACADEMY_LICENSE.txt) and [template license](TEMPLATE_LICENSE.txt).
+## Licensing
+
+© 2026 DoctorOyster. [All Rights Reserved](LICENSE) for Pearl’s original code, artwork, textures and documentation.
+
+The [CurseForge Academy license](ACADEMY_LICENSE.txt) covers material from Kaupenjoe’s tutorial project. The [NeoForged template license](TEMPLATE_LICENSE.txt) covers the supplied project template. Each MIT license applies only to its respective third-party material.
