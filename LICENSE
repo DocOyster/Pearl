@@ -1,9 +1,77 @@
 Pearl
 Copyright © 2026 DoctorOyster. All Rights Reserved.
 
-This notice covers Pearl's original source code, artwork and documentation.
-No permission to copy, modify or distribute these materials is granted by
-this notice. Third-party materials remain subject to their own licenses.
+This license covers Pearl's original source code, artwork,
+textures and documentation.
 
-See TEMPLATE_LICENSE.txt for the NeoForged project template and
-ACADEMY_LICENSE.txt for code adapted from CurseForge Academy.
+Permission is granted to use Pearl for personal gameplay,
+multiplayer servers and modpacks, subject to the terms below.
+
+Modpacks and servers
+
+You may include official, unmodified releases of Pearl in public
+or private modpacks and server packs without requesting
+permission, provided that:
+
+- The modpack or server pack is freely available to its intended
+  users without requiring payment.
+- Pearl is distributed unmodified, with all included copyright
+  and license notices intact.
+- Distribution complies with the rules of the hosting platform.
+
+Voluntary donations and platform author rewards are permitted
+where allowed by the applicable platform and Minecraft terms.
+
+Credit and a link to the official project page are appreciated
+but are not required.
+
+Customization and compatibility
+
+You may customize Pearl's gameplay through external datapacks,
+scripts, resource packs and compatibility mods, including changes
+to recipes, loot tables and progression.
+
+This permission does not grant the right to redistribute Pearl's
+original code or assets separately.
+
+Videos, streaming and screenshots
+
+You may create and share videos, livestreams, screenshots,
+guides and reviews featuring Pearl, including monetized content,
+subject to applicable Minecraft and platform terms.
+
+Restrictions
+
+Unless separately authorized by DoctorOyster, you may not:
+
+- Redistribute Pearl as a standalone download or mirror.
+- Distribute modified builds or derivative versions of Pearl.
+- Copy or redistribute Pearl's original source code, artwork,
+  textures or documentation outside the permissions above.
+- Include Pearl in a paid modpack or server pack.
+
+Pearl itself may not be sold.
+
+All rights not expressly granted are reserved.
+
+Third-party materials
+
+Third-party materials included in Pearl remain subject to their
+respective licenses. Nothing in this license restricts rights
+granted under those licenses.
+
+See TEMPLATE_LICENSE.txt for the NeoForged project template
+and ACADEMY_LICENSE.txt for material adapted from CurseForge
+Academy.
+
+Disclaimer
+
+Pearl is provided "as is", without warranty of any kind.
+To the extent permitted by applicable law, the author shall
+not be liable for damages arising from its use.
+
+Official project
+https://www.curseforge.com/minecraft/mc-mods/pearl-ocean-treasures
+
+Source and contact
+https://github.com/DocOyster/Pearl

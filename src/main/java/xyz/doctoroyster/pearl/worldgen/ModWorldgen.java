@@ -30,6 +30,7 @@ public final class ModWorldgen {
     private static final String NAME = "akoya_oyster_patch";
     private static final Identifier ID = Identifier.fromNamespaceAndPath(Pearl.MODID, NAME);
     private static final Supplier<AkoyaPatchFeature> PATCH = FEATURES.register(NAME, AkoyaPatchFeature::new);
+    // Shallow retries require the same weight. Weights of 70 or more also allow rare large colonies.
     static final Map<ResourceKey<Biome>, Integer> HABITATS = Map.of(
             Biomes.LUKEWARM_OCEAN, 100, Biomes.OCEAN, 80, Biomes.STONY_SHORE, 80, Biomes.BEACH, 70,
             Biomes.WARM_OCEAN, 30, Biomes.DEEP_LUKEWARM_OCEAN, 20, Biomes.DEEP_OCEAN, 10);

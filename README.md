@@ -1,14 +1,20 @@
 # Pearl
 
-Minecraft Java Edition 1.21.11 · NeoForge 21.11.38-beta · Alpha
+Minecraft Java Edition 1.21.11 · NeoForge 21.11.38-beta · Beta
+
+Pearl is my first Minecraft mod, inspired by my kids and their ideas as I learn how to make mods.
 
 An Akoya Oyster can be a quick meal or the start of a treasure hunt. Shuck it with a tool or sword in the crafting grid and you might find a pearl. Even an empty shell is worth keeping.
 
+![Wild Akoya Oyster Beds](docs/images/wild-akoya.jpg)
+
 ## Getting started
 
-Download the mod JAR from [GitHub Releases](https://github.com/DocOyster/Pearl/releases) and put it in the `mods` folder of your NeoForge instance.
+Download Pearl from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/pearl-ocean-treasures) or [GitHub Releases](https://github.com/DocOyster/Pearl/releases) and place the JAR in the `mods` folder of your NeoForge instance.
 
-Look for little bursts of bubbles over sand and gravel along ocean shores, especially in lukewarm water. Bring a pickaxe and try hovering over a bed before you harvest it. In existing worlds, explore newly generated areas to find wild oysters. Beds are also available in the Pearl Creative tab.
+Look for little bursts of bubbles over sand and gravel along ocean shores, especially in lukewarm water. Bring a pickaxe and try hovering over a bed before you harvest it.
+
+When shucking oysters, you'll see an empty shell in the crafting preview. Go ahead and take it. You might find something else inside.
 
 ## Things to try
 
@@ -17,17 +23,61 @@ Look for little bursts of bubbles over sand and gravel along ocean shores, espec
 - **Dive a little deeper.** Save your Perfect Akoya Pearls for a bracelet. Hold it in your offhand on your next dive.
 - **Build with Nacre.** A pickaxe can turn a pearl into fragments. Take fragments and empty shells to a grindstone to discover Pearlescence. Try a stonecutter on the Nacre blocks you craft.
 
+![Copper Sieve](docs/images/copper-sieve.png)
+
+## Building with Nacre
+
+Nacre is inspired by mother-of-pearl, the material found inside oyster shells. It comes in four varieties, each with matching stairs, slabs and walls.
+
+![Nacre cottage](docs/images/nacre-cottage.jpg)
+
+## Installation and compatibility
+
+- Minecraft Java Edition 1.21.11
+- NeoForge 21.11.38-beta
+- Java 21
+- Install Pearl on both the client and server.
+- No additional mod dependencies.
+
+Wild oyster beds generate in new chunks. If you're adding Pearl to an existing world, you'll need to explore new areas to find them.
+
+Pearl is still in development. I've tested it in single-player and on a local dedicated server with one player. Multiplayer and compatibility with other mods and modpacks still need more testing.
+
+Please back up your worlds before trying the mod.
+
 ## Planned features
 
-- Black-lip, Gold-lip/White-lip and Rainbow oysters, each with distinctive pearls.
+- Black-lip, Gold-lip/White-lip and Rainbow oysters, each with distinctive pearls and uses.
 - Oyster farming and a way to harvest oyster meat when shucking.
 
-## About Pearl
+## Feedback and bug reports
 
-I’m DoctorOyster, and Pearl is my first Minecraft mod. I’m learning with [Kaupenjoe’s tutorial series at CurseForge Academy](https://www.youtube.com/playlist?list=PLDLaxSiEu27tSmd-mRpbyFqmH2e5DQkbW).
+I'd love to hear about your experience with Pearl.
+
+If you run into a problem, please [open a bug report](https://github.com/DocOyster/Pearl/issues/new?template=bug_report.yml).
+
+You can also follow the [changelog](CHANGELOG.md) to see what's changed between versions.
+
+## Credits
+
+I'm learning to make mods with [Kaupenjoe's tutorial series at CurseForge Academy](https://www.youtube.com/playlist?list=PLDLaxSiEu27tSmd-mRpbyFqmH2e5DQkbW).
+
+## Modpacks
+
+You're welcome to include Pearl in your public or private modpack, including server packs. No need to ask for permission.
+
+Please use an official, unmodified release of Pearl. You're also welcome to adjust recipes, loot tables and other gameplay elements to fit your pack using datapacks, scripts or other external tools.
+
+Credit is appreciated but entirely optional. I'd love to hear about any packs that include Pearl!
+
+## Videos and streaming
+
+Feel free to make videos, stream, write guides or share screenshots featuring Pearl. Monetized videos and streams are welcome too.
 
 ## Licensing
 
-© 2026 DoctorOyster. [All Rights Reserved](LICENSE) for Pearl’s original code, artwork, textures and documentation.
+© 2026 DoctorOyster. [All Rights Reserved](LICENSE) for Pearl's original code, artwork, textures and documentation.
 
-The [CurseForge Academy license](ACADEMY_LICENSE.txt) covers material from Kaupenjoe’s tutorial project. The [NeoForged template license](TEMPLATE_LICENSE.txt) covers the supplied project template. Each MIT license applies only to its respective third-party material.
+Please see the [license](LICENSE) for the full permissions and conditions, including redistribution and paid modpacks.
+
+The [CurseForge Academy license](ACADEMY_LICENSE.txt) covers material from Kaupenjoe's tutorial project. The [NeoForged template license](TEMPLATE_LICENSE.txt) covers the supplied project template. Each MIT license applies only to its respective third-party material.

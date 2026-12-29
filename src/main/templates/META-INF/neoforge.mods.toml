@@ -5,10 +5,15 @@ issueTrackerURL="https://github.com/DocOyster/Pearl/issues"
 modId="${mod_id}"
 version="${mod_version}"
 displayName="${mod_name}"
-displayURL="https://github.com/DocOyster/Pearl"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/pearl-ocean-treasures"
+logoFile="pearl.png"
+logoBlur=false
+credits="Inspired by my kids and their ideas. Special thanks to Kaupenjoe for helping me learn how to make Minecraft mods."
 authors="DoctorOyster"
 description='''
-Shuck Akoya oysters and trade their pearls, or sift for Perfect Pearls to craft a bracelet that lets you breathe underwater. Grind shells and fragments into Pearlescence to build with Nacre.
+Discover Akoya Oysters along the ocean floor. Shuck them for food and a chance to find pearls, trade with villagers, or search for Perfect Akoya Pearls to craft a bracelet that lets you breathe underwater.
+
+Even an empty shell is worth keeping. Turn shells and pearl fragments into Pearlescence and build with Nacre.
 '''
 
 [[mixins]]

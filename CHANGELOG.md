@@ -1,5 +1,27 @@
 # Changelog
 
+## Pearl v0.0.5-beta
+
+Minecraft 1.21.11 · NeoForge · Beta
+
+### Pearl's first beta
+
+Pearl is moving into beta! The gameplay remains unchanged from 0.0.4-alpha, with a few improvements to compatibility and presentation.
+
+### Changes
+
+- Added Minecraft item tags for all Nacre stairs, slabs and walls, improving compatibility with other mods and datapacks.
+- Added Pearl's logo, updated description and credits to the in-game Mods screen.
+- Updated the in-game homepage link to CurseForge.
+- Clarified permissions for modpacks, servers and content creators.
+
+### Known limitations
+
+- Wild Akoya Oyster Beds generate only in new chunks.
+- Harvested oyster beds don't regrow yet.
+- Villager prices and automatic payments still use emeralds. Place pearls in the payment slots manually.
+- Multiplayer and compatibility with other mods and modpacks still need more testing.
+
 ## Pearl v0.0.4-alpha
 
 Minecraft 1.21.11 · NeoForge · Pre-release

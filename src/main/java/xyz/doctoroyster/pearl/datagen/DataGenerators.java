@@ -24,6 +24,7 @@ public final class DataGenerators {
         generator.addProvider(true, new ModSoundProvider(output));
         generator.addProvider(true, new ModRecipeProvider.Runner(output, lookup));
         generator.addProvider(true, new ModBlockTagProvider(output, lookup));
+        generator.addProvider(true, new ModItemTagProvider(output, lookup));
         generator.addProvider(true, new LootTableProvider(output, Set.of(), List.of(
                 new LootTableProvider.SubProviderEntry(ModBlockLootTableProvider::new, LootContextParamSets.BLOCK)), lookup));
     }
