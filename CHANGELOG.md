@@ -1,5 +1,29 @@
 # Changelog
 
+## Pearl v0.1.0-beta
+
+Minecraft 1.21.11 · NeoForge · Beta
+
+### Growing Oysters
+
+Save four Empty Akoya Shells from shucking and arrange them in a square to craft an Akoya Shell Cluster. Plant it underwater on sand, red sand or gravel. A pond you built yourself works too.
+
+- Watch the open shells grow into a pair of closed oysters. When bubbles rise, use Copper Oyster Tongs to collect two Akoya Oysters. Leave the shells in place and another pair will grow.
+- Mature colonies help you catch your breath underwater. If the water drains away, growth pauses until the colony is submerged again.
+- A dispenser with Copper Oyster Tongs can harvest mature colonies. The oysters drop beside the colony.
+- To move a colony, mine it with a pickaxe. You'll recover four empty shells and, if the colony was mature, both oysters.
+- Wild Akoya Oyster Beds now show a single oyster partly buried in sand. You can still mine one with a pickaxe. Using tongs instead gives you one oyster and leaves ordinary sand behind. Wild beds don't regrow.
+
+### Updating from 0.0.5-beta
+
+Back up your world and replace the previous Pearl JAR on both the client and server. Existing wild beds get the new look automatically. You can use shells you've already collected to start farming.
+
+### Known limitations
+
+- If you're adding Pearl to a world for the first time, explore newly generated chunks to find wild beds.
+- Villagers still display emerald prices. Place Akoya Pearls in the payment slot manually.
+- Multiplayer and compatibility with other mods and modpacks still need more testing.
+
 ## Pearl v0.0.5-beta
 
 Minecraft 1.21.11 · NeoForge · Beta

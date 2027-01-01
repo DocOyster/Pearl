@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "N": "minecraft:copper_nugget",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "C C",
+    " N ",
+    "S S"
+  ],
+  "result": {
+    "count": 1,
+    "id": "pearl:copper_oyster_tongs"
+  }
+}

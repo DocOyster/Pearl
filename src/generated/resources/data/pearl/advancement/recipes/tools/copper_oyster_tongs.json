@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_akoya_oyster": {
+      "conditions": {
+        "items": [
+          {
+            "items": "pearl:akoya_oyster"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "pearl:copper_oyster_tongs"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_akoya_oyster"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "pearl:copper_oyster_tongs"
+    ]
+  }
+}

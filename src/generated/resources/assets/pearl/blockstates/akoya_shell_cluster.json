@@ -1,0 +1,49 @@
+{
+  "variants": {
+    "age=0,rotation=0": {
+      "model": "pearl:block/akoya_shell_cluster_0"
+    },
+    "age=0,rotation=1": {
+      "model": "pearl:block/akoya_shell_cluster_0",
+      "y": 90
+    },
+    "age=0,rotation=2": {
+      "model": "pearl:block/akoya_shell_cluster_0",
+      "y": 180
+    },
+    "age=0,rotation=3": {
+      "model": "pearl:block/akoya_shell_cluster_0",
+      "y": 270
+    },
+    "age=1,rotation=0": {
+      "model": "pearl:block/akoya_shell_cluster_1"
+    },
+    "age=1,rotation=1": {
+      "model": "pearl:block/akoya_shell_cluster_1",
+      "y": 90
+    },
+    "age=1,rotation=2": {
+      "model": "pearl:block/akoya_shell_cluster_1",
+      "y": 180
+    },
+    "age=1,rotation=3": {
+      "model": "pearl:block/akoya_shell_cluster_1",
+      "y": 270
+    },
+    "age=2,rotation=0": {
+      "model": "pearl:block/akoya_shell_cluster_2"
+    },
+    "age=2,rotation=1": {
+      "model": "pearl:block/akoya_shell_cluster_2",
+      "y": 90
+    },
+    "age=2,rotation=2": {
+      "model": "pearl:block/akoya_shell_cluster_2",
+      "y": 180
+    },
+    "age=2,rotation=3": {
+      "model": "pearl:block/akoya_shell_cluster_2",
+      "y": 270
+    }
+  }
+}

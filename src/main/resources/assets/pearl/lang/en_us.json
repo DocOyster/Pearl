@@ -1,6 +1,9 @@
 {
   "itemGroup.pearl": "Pearl",
   "block.pearl.akoya_oyster_bed": "Akoya Oyster Bed",
+  "block.pearl.akoya_shell_cluster": "Akoya Shell Cluster",
+  "item.pearl.copper_oyster_tongs": "Copper Oyster Tongs",
+  "tooltip.pearl.cluster": "Place underwater on sand or gravel to grow oysters.",
   "item.pearl.akoya_oyster": "Akoya Oyster",
   "item.pearl.akoya_pearl": "Akoya Pearl",
   "item.pearl.pearl_fragment": "Pearl Fragment",

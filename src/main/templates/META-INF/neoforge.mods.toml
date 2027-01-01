@@ -11,9 +11,9 @@ logoBlur=false
 credits="Inspired by my kids and their ideas. Special thanks to Kaupenjoe for helping me learn how to make Minecraft mods."
 authors="DoctorOyster"
 description='''
-Discover Akoya Oysters along the ocean floor. Shuck them for food and a chance to find pearls, trade with villagers, or search for Perfect Akoya Pearls to craft a bracelet that lets you breathe underwater.
+Look for bubbles along the ocean floor to find Akoya Oysters. Eat one on your travels or shuck it for a chance to find a pearl. Trade pearls with villagers or sift them in a Copper Sieve to find Perfect Akoya Pearls for a bracelet that lets you breathe underwater.
 
-Even an empty shell is worth keeping. Turn shells and pearl fragments into Pearlescence and build with Nacre.
+Save four empty shells to start an oyster farm. Harvest your colonies with Copper Oyster Tongs, or turn shells and pearl fragments into Pearlescence to build with Nacre.
 '''
 
 [[mixins]]

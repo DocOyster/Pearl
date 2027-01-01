@@ -6,7 +6,7 @@ Pearl is my first Minecraft mod, inspired by my kids and their ideas as I learn 
 
 An Akoya Oyster can be a quick meal or the start of a treasure hunt. Shuck it with a tool or sword in the crafting grid and you might find a pearl. Even an empty shell is worth keeping.
 
-![Wild Akoya Oyster Beds](docs/images/wild-akoya.jpg)
+![Empty, juvenile and mature Akoya oyster colonies from left to right](docs/images/growing-oysters.png)
 
 ## Getting started
 
@@ -15,6 +15,19 @@ Download Pearl from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/pe
 Look for little bursts of bubbles over sand and gravel along ocean shores, especially in lukewarm water. Bring a pickaxe and try hovering over a bed before you harvest it.
 
 When shucking oysters, you'll see an empty shell in the crafting preview. Go ahead and take it. You might find something else inside.
+
+## Growing oysters
+
+Arrange four Empty Akoya Shells in a 2×2 square to make an Akoya Shell Cluster. Use it on sand, red sand or gravel with a water source block directly above it. Even a shallow pond will do.
+
+Look for two closed shells and rising bubbles. That's your cue to harvest with Copper Oyster Tongs. You'll get two oysters, and the empty shells will start growing another pair. You can also hover over a mature colony to catch your breath.
+
+To make tongs, put a copper ingot in each top corner of a crafting table, a copper nugget in the center and a stick in each bottom corner.
+
+- **Growing time.** A colony takes about 40 minutes on average at the default random tick speed. Individual colonies vary. Growth pauses when the colony dries out or the area isn't ticking.
+- **Moving a colony.** Use a pickaxe to recover all four shells, plus both oysters if they're mature.
+- **Automating the harvest.** Point a dispenser at a colony, put tongs inside and give it a redstone pulse. A successful harvest drops the oysters at the colony.
+- **Harvesting in the wild.** Tongs collect one oyster and leave ordinary sand behind. Only cultivated colonies regrow.
 
 ## Things to try
 
@@ -41,14 +54,14 @@ Nacre is inspired by mother-of-pearl, the material found inside oyster shells. I
 
 Wild oyster beds generate in new chunks. If you're adding Pearl to an existing world, you'll need to explore new areas to find them.
 
-Pearl is still in development. I've tested it in single-player and on a local dedicated server with one player. Multiplayer and compatibility with other mods and modpacks still need more testing.
+Pearl is still in development. Testing has included single-player and a local dedicated server. Multiplayer and compatibility with other mods and modpacks still need more testing.
 
 Please back up your worlds before trying the mod.
 
 ## Planned features
 
 - Black-lip, Gold-lip/White-lip and Rainbow oysters, each with distinctive pearls and uses.
-- Oyster farming and a way to harvest oyster meat when shucking.
+- A way to harvest oyster meat when shucking.
 
 ## Feedback and bug reports
 
